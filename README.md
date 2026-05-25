@@ -1,5 +1,7 @@
 # Autenticação
 
+> Endereço do zip: [https://github.com/rodrigoclira/django-auth/archive/refs/heads/main.zip](https://github.com/rodrigoclira/django-auth/archive/refs/heads/main.zip)
+
 Este projeto tem como objetivo discutir Autenticação utilizando o _framework_ Django.
 
 # Usando o Framework Django
